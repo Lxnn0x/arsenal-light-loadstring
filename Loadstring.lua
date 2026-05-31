@@ -40,6 +40,26 @@ local Window = Rayfield:CreateWindow({
    }
 })
 
+if game.PlaceId == 286090429 then
+    Rayfield:Notify({
+       Title = "Found Arsenal",
+       Content = "Have Fun!!",
+       Duration = 6.5,
+       Image = 4483362458,
+})
+
+else
+    Rayfield:Notify({
+       Title = "Wrong Game!!!",
+       Content = "This script is for Arsenal",
+       Duration = 6.5,
+       Image = 4483362458,
+})
+
+task.wait(0.5)
+Rayfield.Destroy()
+end
+
 local MainTab = Window:CreateTab("Main", 4483362458)
 
 -- Services & Variablen
